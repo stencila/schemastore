@@ -1,0 +1,10 @@
+[workspace]
+id = "ws4x8zj6svsw"
+
+[site]
+exclude = [
+  ".git/**",
+  ".stencila/**",
+  "stencila.local.toml",
+]
+
